@@ -33,3 +33,12 @@ K01–K03 -> data audit and financial explorer; K04–K06 -> benchmark, threshol
 
 ## Source and gap register
 Reviewed source headings and extracted text: credit decision deck pp3–14; ML Workflows pp1–3; evaluation deck pp1–5; fraud case pp15–63 and notebook markdown phases 1–13. Notebook not rerun in this increment. Full page-by-page visual verification and historical conversation reconciliation outstanding. Dataset license, feature timing, horizon and dictionary unresolved. Regulatory specifics and JHU agent material require separate source verification. No proprietary files or verbatim slide content committed. Existing implementation remains exploratory; no new coding until product requirements are approved.
+
+## Expanded study notes — index
+The original K01–K09 baseline above remains the traceability reference. The following chapters expand the project recap; they are preliminary study notes, not independently verified source transcriptions.
+- [01_CREDIT_RISK_BANKING](knowledge/01_CREDIT_RISK_BANKING.md)
+- [02_FINANCIAL_DATA_ENGINEERING](knowledge/02_FINANCIAL_DATA_ENGINEERING.md)
+- [03_SCORING_MACHINE_LEARNING](knowledge/03_SCORING_MACHINE_LEARNING.md)
+- [04_MODEL_VALIDATION_EXPLAINABILITY](knowledge/04_MODEL_VALIDATION_EXPLAINABILITY.md)
+- [05_RISK_GOVERNANCE_AGENTIC_AI](knowledge/05_RISK_GOVERNANCE_AGENTIC_AI.md)
+- [06_LEARNING_ROADMAP](knowledge/06_LEARNING_ROADMAP.md)
