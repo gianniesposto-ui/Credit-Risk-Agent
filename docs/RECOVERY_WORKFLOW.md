@@ -1,0 +1,3 @@
+# Reconstructed engineering workflow — review candidate
+
+Historical AGENTS.md v0.2 is not available verbatim and approval is not established. Proposed workflow: acquire original dataset, record SHA-256 and provenance; inspect target, schema, duplicates, missingness and leakage; establish untouched test split; develop reproducible baseline and candidate models; evaluate thresholds and calibration on development only; perform final test once; explain results and deliver notebook/report in VS Code. Use deterministic seeds, versioned dependencies, tests and documented assumptions. Keep test data isolated from model selection. Separate original educational deliverable from later agent extension. No real data runs until provenance and schema are verified.
