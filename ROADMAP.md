@@ -1,12 +1,11 @@
-# Roadmap
-
-- CR00: foundation and reconcile prior specifications.
-- CR01: recover local code and licensed dataset; audit data and target.
-- CR02: logistic baseline and leakage-safe evaluation.
-- CR03: random forest and XGBoost benchmark.
-- CR04: calibration, validation and explainability.
-- CR05: policy engine and assessment agent.
-- CR06: harness, evaluation and end-to-end tests.
-- CR07: UI and demo.
-
-Each increment requires evidence, tests and review before closure. Implementation status pending verification.
+# Discovery roadmap v2 — review candidate
+Previous implementation roadmap preserved in Git history; identifiers below refer to discovery reset, not historical implementation completion.
+- CR-01 Knowledge & Product Definition: documents prepared, owner validation pending.
+- CR-02 Business Process & Use Cases: six documents prepared and reviewed, owner validation pending.
+- CR-03 Data Contracts & Data Engineering: pending.
+- CR-04 Quantitative Model Design: pending.
+- CR-05 AI Agent & Harness Design: pending.
+- CR-06 Architecture & UI Design: pending.
+- CR-07 Test & Evaluation Strategy: pending.
+- CR-08 Implementation & Release: blocked until PRODUCT.md G0/G1 approval.
+Existing code exploratory; no execution or release claim. Open decisions D01–D07 remain in PRODUCT.md.
